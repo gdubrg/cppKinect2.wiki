@@ -3,13 +3,35 @@ A very **user-friendly** way to use Kinect One with **C++**
 
 ***
 
+**Prerequisites:**
+- OpenCV
+- Microsoft Kinect SDK (v2.0)
+
+***
+
 **How to use:**
 * Import all files (.cpp, .h) in your project. _Acquisitionkinect2_ is the acquisition from Microsoft Kinect One, _frameset.h_ is the container for all data extracted from the device.
 * Create a loop and call the method `getframe(frameset)`, using as parameter an instance of frameset.h
 * Get the data from the frameset
 * That's all!
 
+***
 
+**Code sample**
+```
+int main(){
+ ...
+ Acquisition *_pkinect = nullptr;
+ FrameSet frame;
+
+ _pkinect = new AcquisitionKinect2();
+ _pkinect->setSkeleton(MODE_CLOSEST);
+ _pkinect->setResolution(RESOLUTION_VGA);
+
+ while(1){
+   _pkinect->getFrame(frame);
+}
+```
 ***
 
 **Data inside frameset**:
@@ -28,41 +50,35 @@ A very **user-friendly** way to use Kinect One with **C++**
 ***
 
 **Skeleton Joint names:**
-`enum jointNames{`
-    `FS_head,`
-    `FS_neck,`
-    `FS_shoulderCenter,`
-    `FS_spineShoulder,`
-    `FS_shoulderRight,`
-    `FS_elbowRight,`
-    `FS_wristRight,`
-    `FS_handRight,`
-    `FS_thumbRight,`
-    `FS_shoulderLeft,`
-    `FS_elbowLeft,`
-    `FS_wristLeft,`
-    `FS_handLeft,`
-    `FS_thumbLeft,`
-    `FS_spineMid,`
-    `FS_spine,`
-    `FS_spineBase,`
-    `FS_hipCenter,`
-    `FS_hipRight,`
-    `FS_kneeRight,`
-    `FS_ankleRight,`
-    `FS_footRight,`
-    `FS_hipLeft,`
-    `FS_kneeLeft,`
-    `FS_ankleLeft,`
-    `FS_footLeft,`
-    `FS_handTipRight,`
-    `FS_handTipLeft`
-`};`
-
-
-***
-
-
-**Prerequisites:**
-- Opencv
-- Microsoft Kinect SDK (v2.0)
+```
+enum jointNames{
+    FS_head,
+    FS_neck,
+    FS_shoulderCenter,
+    FS_spineShoulder,
+    FS_shoulderRight,
+    FS_elbowRight,
+    FS_wristRight,
+    FS_handRight,
+    FS_thumbRight,
+    FS_shoulderLeft,
+    FS_elbowLeft,
+    FS_wristLeft,
+    FS_handLeft,
+    FS_thumbLeft,
+    FS_spineMid,
+    FS_spine,
+    FS_spineBase,
+    FS_hipCenter,
+    FS_hipRight,
+    FS_kneeRight,
+    FS_ankleRight,
+    FS_footRight,
+    FS_hipLeft,
+    FS_kneeLeft,
+    FS_ankleLeft,
+    FS_footLeft,
+    FS_handTipRight,
+    FS_handTipLeft
+};
+```
