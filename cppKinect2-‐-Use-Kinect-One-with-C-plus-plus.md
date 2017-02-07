@@ -33,7 +33,11 @@ int main(){
 }
 ```
 ***
+**Settings**:
+* `setSkeleton()`: select which skeleton in the scenario (`MODE_CLOSEST` selects the closest skeleton from device)
+* `setResolution()`: select resolution of RGB frame (`RESOLUTION_VGA`, `RESOLUTION_FULLHD`)
 
+***
 **Data inside frameset**:
 * Kinect version (`int kinectVersion`)
 * RGB (`cv::Mat RGB`)
