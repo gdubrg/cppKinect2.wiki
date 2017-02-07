@@ -4,10 +4,10 @@ A very **user-friendly** way to use Kinect One with **C++**
 ***
 
 **How to use:**
-1. Import all files (.cpp, .h) in your project. _Acquisitionkinect2_ is the acquisition from Microsoft Kinect One, _frameset.h_ is the container for all data extracted from the device.
-2. Create a loop and call the method `getframe(frameset)`, using as parameter an instance of frameset.h
-3. Get the data from the frameset
-4. That's all!
+* Import all files (.cpp, .h) in your project. _Acquisitionkinect2_ is the acquisition from Microsoft Kinect One, _frameset.h_ is the container for all data extracted from the device.
+* Create a loop and call the method `getframe(frameset)`, using as parameter an instance of frameset.h
+* Get the data from the frameset
+* That's all!
 
 
 ***
